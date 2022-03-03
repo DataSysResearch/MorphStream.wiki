@@ -9,7 +9,9 @@
    | Memory             | 384GB                                                      |
    | OS & Compiler      | Linux 4.15.0-118-generic                                   |
 
-2. JDK version 1.11.0
+2. JDK version 1.8.0
+
+This is because the Unsafe API is not supported in newer JDK. We will address this issue in next version of the system.
 
 ## Reproduce all the experiment results
 
