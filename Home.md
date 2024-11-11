@@ -24,13 +24,6 @@ Processing with Non-deterministic State Access.
 * **[ICDE]** Shuhao Zhang, Bingsheng He, Daniel Dahlmeier, Amelie Chi Zhou, Thomas Heinze. Revisiting the design of data
   stream processing systems on multi-core processors, ICDE, 2017 (code: https://github.com/ShuhaoZhangTony/ProfilingStudy)
 
-## Project Structrue
 
-- `affinity` contains libraries used for pinning threads to corresponding CPUs in Multicore architecture.
-- `appliication` contains all experimental workloads implemented based on MorphStream's programming APIs.
-- `common` contains common utility variable/functions for the entire project.
-- `scripts` contain all experiment scripts to reproduce our experiments.
-- `state-engine` contains state management modules in MorphStream.
-- `stream-engine` contains transactional events scheduling modules in MorphStream.
 
 
