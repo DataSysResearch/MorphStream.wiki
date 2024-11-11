@@ -7,7 +7,7 @@
 - `state-engine` contains state management modules in MorphStream.
 - `stream-engine` contains transactional events scheduling modules in MorphStream.
 
-## Hardware and Software Dependencies
+## How to Run MorphStream
 1. System specification: We run all our experiment in 
 
    | Component         | Details                                                                                            |
@@ -39,8 +39,7 @@ Inside every folder, we can run each experiment easily with the following comman
    bash ${EXPERIMENT_SCRIPT}.sh # e.g., EXPERIMENT_SCRIPT=PerformanceComparison
    ```
 
-
-## Results
+5. Results
 
 All raw data results can be found in `${project_Dir}/result/data/`.
 
