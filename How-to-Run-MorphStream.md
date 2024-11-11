@@ -1,3 +1,12 @@
+## Project Structrue
+
+- `affinity` contains libraries used for pinning threads to corresponding CPUs in Multicore architecture.
+- `appliication` contains all experimental workloads implemented based on MorphStream's programming APIs.
+- `common` contains common utility variable/functions for the entire project.
+- `scripts` contain all experiment scripts to reproduce our experiments.
+- `state-engine` contains state management modules in MorphStream.
+- `stream-engine` contains transactional events scheduling modules in MorphStream.
+
 ## Hardware and Software Dependencies
 1. System specification: We run all our experiment in 
 
