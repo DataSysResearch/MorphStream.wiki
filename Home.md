@@ -1,6 +1,11 @@
 <meta name="robots" content="noindex">
 
-# MorphStream
+# 欢迎来到 MorphStream Wiki
+- **Switch to [中文页面](https://github.com/intellistream/MorphStream/wiki/Home-CN)**
+
+## 项目概述
+
+# Project Overview
 
 ![Java CI with Maven](https://github.com/intellistream/MorphStream/workflows/Java%20CI%20with%20Maven/badge.svg?branch=master)
 
