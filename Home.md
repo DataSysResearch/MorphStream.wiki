@@ -1,6 +1,6 @@
 <meta name="robots" content="noindex">
 
-# 欢迎来到 MorphStream Wiki
+# Welcome to MorphStream Wiki
 - **Switch to [中文页面](https://github.com/intellistream/MorphStream/wiki/Home-CN)**
 
 ## 项目概述
