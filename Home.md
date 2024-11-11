@@ -1,5 +1,4 @@
 <meta name="robots" content="noindex">
-Welcome to the MorphStream wiki!
 
 # MorphStream
 
