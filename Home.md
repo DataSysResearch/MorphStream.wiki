@@ -65,11 +65,7 @@ Inside every folder, we can run each experiment easily with the following comman
    bash ${EXPERIMENT_SCRIPT}.sh # e.g., EXPERIMENT_SCRIPT=PerformanceComparison
    ```
 
-5. Results
-
-All raw data results can be found in `${project_Dir}/result/data/`.
-
-We demonstrate how to draw all figures in our experiments in `scripts/draw/README.md`.
+5. Results: All raw data results can be found in `${project_Dir}/result/data/`. We demonstrate how to draw all figures in our experiments in `scripts/draw/README.md`.
 
 ```
 
