@@ -3,7 +3,7 @@
 # Welcome to MorphStream Wiki
 - **Switch to [中文页面](https://github.com/intellistream/MorphStream/wiki/主页)**
 
-# Project Overview
+## Project Overview
 
 ![Java CI with Maven](https://github.com/intellistream/MorphStream/workflows/Java%20CI%20with%20Maven/badge.svg?branch=master)
 
