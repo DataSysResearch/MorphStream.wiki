@@ -9,15 +9,20 @@
 - 该代码库仍在积极开发中，并将推出更多功能。我们也在积极维护项目 [wiki](https://github.com/intellistream/MorphStream/wiki)，请查看以获取更详细的描述。
 - 欢迎您的贡献，如果您有兴趣参与项目，请 fork 并提交 PR。如果您有任何问题，请随时提交 issue 或发送邮件给我：shuhao_zhang AT hust.edu.cn
 
-## 公开论文
-* **[待审稿]** Jianjun Zhao, Yancan Mao, Zhonghao Yang, Haikun Liu 和 Shuhao Zhang. 基于窗口的可扩展事务流处理与非确定性状态访问。
-* **[VLDBJ]** Zhang, S., Soto, J. & Markl, V. 事务流处理综述. The VLDB Journal 33, 451–479 (2024)
-* **[ICDE]** Jianjun Zhao*, Haikun Liu, Shuhao Zhang, Zhuohui Duan, Xiaofei Liao, Hai Jin, Yu Zhang. 多核下的事务流处理快速并行恢复，ICDE，2024
-* **[ICDE]** Siqi Xiang*, Zhonghao Yang*, Shuhao Zhang, Jianjun Zhao, Yancan Mao. MorphStream：流数据上事务的可扩展处理，ICDE（演示），2024
-* **[SIGMOD]** Yancan Mao 和 Jianjun Zhao 和 Shuhao Zhang 和 Haikun Liu 和 Volker Markl. MorphStream：多核下可扩展事务流处理的自适应调度，SIGMOD，2023
-* **[ICDE]** Shuhao Zhang, Yingjun Wu, Feng Zhang, Bingsheng He. 面向多核处理器的并发有状态流处理，ICDE，2020
-* **[SIGMOD]** Shuhao Zhang, Jiong He, Chi Zhou（Amelie），Bingsheng He. BriskStream：多核架构下的流处理扩展，SIGMOD，2019（代码：https://github.com/Xtra-Computing/briskstream）
-* **[ICDE]** Shuhao Zhang, Bingsheng He, Daniel Dahlmeier, Amelie Chi Zhou, Thomas Heinze. 重新审视多核处理器上数据流处理系统的设计，ICDE，2017（代码：https://github.com/ShuhaoZhangTony/ProfilingStudy）
+## 论文发表
+* **[Under Review]** Jianjun Zhao, Yancan Mao, Zhonghao Yang, Haikun Liu and Shuhao Zhang. Scalable Window-based Transactional Stream
+Processing with Non-deterministic State Access.
+* **[VLDBJ]** Zhang, S., Soto, J. & Markl, V. A survey on transactional stream processing. The VLDB Journal 33, 451–479 (2024)
+* **[ICDE]** Jianjun Zhao*, Haikun Liu, Shuhao Zhang, Zhuohui Duan, Xiaofei Liao, Hai Jin, Yu Zhang. Fast Parallel Recovery for Transactional Stream Processing on Multicores, ICDE, 2024
+* **[ICDE]** Siqi Xiang*, Zhonghao Yang*, Shuhao Zhang, Jianjun Zhao, Yancan Mao. MorphStream: Scalable Processing of Transactions over Streams, ICDE (Demo), 2024
+* **[SIGMOD]** Yancan Mao and Jianjun Zhao and Shuhao Zhang and Haikun Liu and Volker Markl. MorphStream: Adaptive
+  Scheduling for Scalable Transactional Stream Processing on Multicores, SIGMOD, 2023
+* **[ICDE]** Shuhao Zhang, Yingjun Wu, Feng Zhang, Bingsheng He. Towards Concurrent Stateful Stream Processing on
+  Multicore Processors, ICDE, 2020
+* **[SIGMOD]** Shuhao Zhang, Jiong He, Chi Zhou (Amelie), Bingsheng He. BriskStream: Scaling Stream Processing on
+  Multicore Architectures, SIGMOD, 2019 (code: https://github.com/Xtra-Computing/briskstream)
+* **[ICDE]** Shuhao Zhang, Bingsheng He, Daniel Dahlmeier, Amelie Chi Zhou, Thomas Heinze. Revisiting the design of data
+  stream processing systems on multi-core processors, ICDE, 2017 (code: https://github.com/ShuhaoZhangTony/ProfilingStudy)
 
 ## 项目结构
 
